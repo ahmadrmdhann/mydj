@@ -58,7 +58,7 @@ class _TentangAplikasiPageState extends State<TentangAplikasiPage> {
               ),
             ),
             Text(
-              "https://github.com/ahmdrmdhann",
+              "https://github.com/ahmadrmdhann/mydj",
               style: TextStyle(
                 fontSize: 18,
                 color: Colors.blue,
